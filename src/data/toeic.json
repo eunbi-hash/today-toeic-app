@@ -1,0 +1,413 @@
+[
+  {
+    "id": 1,
+    "question": "빈칸에 들어갈 가장 적절한 단어는?",
+    "sentence": "He _____ to school every day.",
+    "options": ["go", "goes", "going", "went"],
+    "answer": 1,
+    "explanation": "주어가 he(3인칭 단수)이므로 동사에 s가 붙어 goes가 정답입니다."
+  },
+  {
+    "id": 2,
+    "question": "문장을 알맞게 완성하세요.",
+    "sentence": "They _____ lunch at noon.",
+    "options": ["eat", "eats", "ate", "eating"],
+    "answer": 0,
+    "explanation": "주어 They는 복수이므로 동사 원형 eat이 정답입니다."
+  },
+  {
+    "id": 3,
+    "question": "빈칸에 들어갈 단어는?",
+    "sentence": "The meeting was _____ until next week.",
+    "options": ["postpone", "postponed", "postponing", "postpones"],
+    "answer": 1,
+    "explanation": "be동사 뒤에는 과거분사 형태가 와야 하므로 postponed가 정답입니다."
+  },
+  {
+    "id": 4,
+    "question": "다음 중 빈칸에 알맞은 전치사는?",
+    "sentence": "She is responsible _____ managing the team.",
+    "options": ["with", "to", "for", "on"],
+    "answer": 2,
+    "explanation": "responsible은 항상 for와 함께 쓰이므로 for가 정답입니다."
+  },
+  {
+    "id": 5,
+    "question": "빈칸에 들어갈 단어로 알맞은 것은?",
+    "sentence": "Please _____ the form carefully.",
+    "options": ["complete", "complain", "contain", "contact"],
+    "answer": 0,
+    "explanation": "문맥상 '양식을 작성하다'라는 의미의 complete가 정답입니다."
+  },
+  {
+    "id": 6,
+    "question": "다음 단어의 뜻으로 알맞은 것은? (purchase)",
+    "sentence": "purchase = ?",
+    "options": ["구매하다", "빌리다", "포기하다", "예약하다"],
+    "answer": 0,
+    "explanation": "purchase는 '구매하다'라는 뜻이므로 1번이 정답입니다."
+  },
+  {
+    "id": 7,
+    "question": "빈칸에 들어갈 적절한 단어는?",
+    "sentence": "The report was _____ by the manager.",
+    "options": ["review", "reviewed", "reviewing", "reviews"],
+    "answer": 1,
+    "explanation": "be동사 뒤에는 과거분사가 와야 하므로 reviewed가 정답입니다."
+  },
+  {
+    "id": 8,
+    "question": "다음 단어의 뜻으로 알맞은 것은? (implement)",
+    "sentence": "implement = ?",
+    "options": ["시행하다", "고용하다", "추천하다", "설명하다"],
+    "answer": 0,
+    "explanation": "implement는 '시행하다, 실행하다'라는 뜻입니다."
+  },
+  {
+    "id": 9,
+    "question": "문법상 알맞은 표현은?",
+    "sentence": "She _____ to finish the project.",
+    "options": ["try", "tries", "tried", "trying"],
+    "answer": 1,
+    "explanation": "She는 3인칭 단수이므로 tries가 정답입니다."
+  },
+  {
+    "id": 10,
+    "question": "단어 뜻 고르기 (allocate)",
+    "sentence": "allocate = ?",
+    "options": ["할당하다", "예상하다", "설치하다", "요구하다"],
+    "answer": 0,
+    "explanation": "allocate는 '할당하다'라는 뜻입니다."
+  },
+
+  {
+    "id": 11,
+    "question": "빈칸을 채우세요.",
+    "sentence": "The CEO will _____ the results tomorrow.",
+    "options": ["announce", "announced", "announcing", "announcement"],
+    "answer": 0,
+    "explanation": "will 뒤에는 동사 원형이 오므로 announce가 정답입니다."
+  },
+  {
+    "id": 12,
+    "question": "단어 뜻 고르기 (mandatory)",
+    "sentence": "mandatory = ?",
+    "options": ["의무적인", "불가능한", "예정된", "즉각적인"],
+    "answer": 0,
+    "explanation": "mandatory는 '의무적인'이라는 뜻입니다."
+  },
+  {
+    "id": 13,
+    "question": "문장 완성",
+    "sentence": "She _____ a new car last week.",
+    "options": ["buys", "buy", "bought", "buying"],
+    "answer": 2,
+    "explanation": "last week는 과거 시점을 나타내므로 bought가 정답입니다."
+  },
+  {
+    "id": 14,
+    "question": "단어 뜻 고르기 (inspect)",
+    "sentence": "inspect = ?",
+    "options": ["검사하다", "위반하다", "지시하다", "교체하다"],
+    "answer": 0,
+    "explanation": "inspect는 '검사하다'라는 뜻입니다."
+  },
+  {
+    "id": 15,
+    "question": "빈칸 문제",
+    "sentence": "The file is not _____ yet.",
+    "options": ["prepare", "prepared", "preparing", "prepares"],
+    "answer": 1,
+    "explanation": "is not 뒤에는 과거분사 prepared가 와야 합니다."
+  },
+  {
+    "id": 16,
+    "question": "뜻 고르기 (submit)",
+    "sentence": "submit = ?",
+    "options": ["제출하다", "고민하다", "측정하다", "발송하다"],
+    "answer": 0,
+    "explanation": "submit은 '제출하다'라는 뜻입니다."
+  },
+
+  {
+    "id": 17,
+    "question": "문장 완성",
+    "sentence": "He _____ to go abroad next year.",
+    "options": ["plan", "plans", "planned", "planning"],
+    "answer": 1,
+    "explanation": "He는 3인칭 단수이므로 plans가 정답입니다."
+  },
+  {
+    "id": 18,
+    "question": "뜻 고르기 (require)",
+    "sentence": "require = ?",
+    "options": ["요구하다", "감사하다", "예측하다", "인정하다"],
+    "answer": 0,
+    "explanation": "require는 '요구하다'라는 뜻입니다."
+  },
+  {
+    "id": 19,
+    "question": "문장 완성",
+    "sentence": "The company _____ new employees.",
+    "options": ["hire", "hires", "hired", "hiring"],
+    "answer": 1,
+    "explanation": "주어 company는 단수이므로 hires가 정답입니다."
+  },
+  {
+    "id": 20,
+    "question": "뜻 고르기 (resume)",
+    "sentence": "resume = ?",
+    "options": ["이력서", "보상", "정리", "준비"],
+    "answer": 0,
+    "explanation": "resume은 '이력서'라는 뜻입니다."
+  },
+
+  {
+    "id": 21,
+    "question": "문장 완성",
+    "sentence": "We need to _____ the cost.",
+    "options": ["reduce", "reducing", "reduced", "reduces"],
+    "answer": 0,
+    "explanation": "to 뒤에는 동사 원형이 와야 하므로 reduce가 정답입니다."
+  },
+  {
+    "id": 22,
+    "question": "뜻 고르기 (efficient)",
+    "sentence": "efficient = ?",
+    "options": ["효율적인", "성공적인", "상세한", "정확한"],
+    "answer": 0,
+    "explanation": "efficient는 '효율적인'이라는 뜻입니다."
+  },
+  {
+    "id": 23,
+    "question": "빈칸 완성",
+    "sentence": "The package was _____ late.",
+    "options": ["deliver", "delivered", "delivering", "delivers"],
+    "answer": 1,
+    "explanation": "was 뒤에는 과거분사가 필요하므로 delivered가 정답입니다."
+  },
+  {
+    "id": 24,
+    "question": "뜻 고르기 (approve)",
+    "sentence": "approve = ?",
+    "options": ["승인하다", "개선하다", "제거하다", "교체하다"],
+    "answer": 0,
+    "explanation": "approve는 '승인하다'라는 뜻입니다."
+  },
+
+  {
+    "id": 25,
+    "question": "문장 완성",
+    "sentence": "She _____ the meeting yesterday.",
+    "options": ["attend", "attends", "attended", "attending"],
+    "answer": 2,
+    "explanation": "yesterday는 과거이므로 attended가 정답입니다."
+  },
+  {
+    "id": 26,
+    "question": "뜻 고르기 (investigate)",
+    "sentence": "investigate = ?",
+    "options": ["조사하다", "반대하다", "전달하다", "생산하다"],
+    "answer": 0,
+    "explanation": "investigate는 '조사하다'라는 뜻입니다."
+  },
+  {
+    "id": 27,
+    "question": "문장 완성",
+    "sentence": "He is _____ for the design.",
+    "options": ["responsible", "response", "respond", "responsive"],
+    "answer": 0,
+    "explanation": "responsible for ~ : '~에 책임이 있다'로 쓰이므로 responsible이 정답입니다."
+  },
+  {
+    "id": 28,
+    "question": "뜻 고르기 (approve)",
+    "sentence": "approve = ?",
+    "options": ["승인하다", "발송하다", "수리하다", "감소하다"],
+    "answer": 0,
+    "explanation": "approve는 '승인하다'라는 뜻입니다."
+  },
+
+  {
+    "id": 29,
+    "question": "문장 완성",
+    "sentence": "The machine _____ working suddenly.",
+    "options": ["stop", "stops", "stopped", "stopping"],
+    "answer": 2,
+    "explanation": "suddenly는 과거 동작을 나타내므로 stopped가 정답입니다."
+  },
+  {
+    "id": 30,
+    "question": "뜻 고르기 (maintenance)",
+    "sentence": "maintenance = ?",
+    "options": ["유지보수", "초대", "위험", "지출"],
+    "answer": 0,
+    "explanation": "maintenance는 '유지보수'라는 뜻입니다."
+  },
+
+  {
+    "id": 31,
+    "question": "문장 완성",
+    "sentence": "The manager _____ to the proposal.",
+    "options": ["agree", "agreed", "agreeing", "agrees"],
+    "answer": 3,
+    "explanation": "manager는 단수이므로 agrees가 정답입니다."
+  },
+  {
+    "id": 32,
+    "question": "뜻 고르기 (consult)",
+    "sentence": "consult = ?",
+    "options": ["상담하다", "예약하다", "수리하다", "전송하다"],
+    "answer": 0,
+    "explanation": "consult는 '상담하다'라는 뜻입니다."
+  },
+  {
+    "id": 33,
+    "question": "문장 완성",
+    "sentence": "The project will _____ soon.",
+    "options": ["begin", "began", "begun", "beginning"],
+    "answer": 0,
+    "explanation": "will 뒤에는 동사 원형 begin이 정답입니다."
+  },
+  {
+    "id": 34,
+    "question": "뜻 고르기 (ensure)",
+    "sentence": "ensure = ?",
+    "options": ["보장하다", "지속하다", "발표하다", "완성하다"],
+    "answer": 0,
+    "explanation": "ensure는 '보장하다'라는 뜻입니다."
+  },
+
+  {
+    "id": 35,
+    "question": "문장 완성",
+    "sentence": "We _____ to hire more staff.",
+    "options": ["need", "needs", "needed", "needing"],
+    "answer": 0,
+    "explanation": "We는 복수 주어이므로 need가 정답입니다."
+  },
+  {
+    "id": 36,
+    "question": "뜻 고르기 (refund)",
+    "sentence": "refund = ?",
+    "options": ["환불하다", "연장하다", "제한하다", "발행하다"],
+    "answer": 0,
+    "explanation": "refund는 '환불하다'라는 뜻입니다."
+  },
+  {
+    "id": 37,
+    "question": "문장 완성",
+    "sentence": "All employees must _____ the rules.",
+    "options": ["follow", "follows", "followed", "following"],
+    "answer": 0,
+    "explanation": "must 뒤에는 동사 원형이 오므로 follow가 정답입니다."
+  },
+  {
+    "id": 38,
+    "question": "뜻 고르기 (expand)",
+    "sentence": "expand = ?",
+    "options": ["확장하다", "이동하다", "수리하다", "연락하다"],
+    "answer": 0,
+    "explanation": "expand는 '확장하다'라는 뜻입니다."
+  },
+
+  {
+    "id": 39,
+    "question": "문장 완성",
+    "sentence": "The store usually _____ at 9 a.m.",
+    "options": ["open", "opens", "opened", "opening"],
+    "answer": 1,
+    "explanation": "store는 단수이므로 opens가 정답입니다."
+  },
+  {
+    "id": 40,
+    "question": "뜻 고르기 (estimate)",
+    "sentence": "estimate = ?",
+    "options": ["견적하다", "보완하다", "지시하다", "축소하다"],
+    "answer": 0,
+    "explanation": "estimate는 '견적하다'라는 뜻입니다."
+  },
+
+  {
+    "id": 41,
+    "question": "문장 완성",
+    "sentence": "He _____ the documents yesterday.",
+    "options": ["send", "sent", "sending", "sends"],
+    "answer": 1,
+    "explanation": "yesterday는 과거이므로 sent가 정답입니다."
+  },
+  {
+    "id": 42,
+    "question": "뜻 고르기 (notify)",
+    "sentence": "notify = ?",
+    "options": ["알리다", "예약하다", "배정하다", "수리하다"],
+    "answer": 0,
+    "explanation": "notify는 '알리다'라는 뜻입니다."
+  },
+  {
+    "id": 43,
+    "question": "문장 완성",
+    "sentence": "The company _____ new products every year.",
+    "options": ["launch", "launches", "launched", "launching"],
+    "answer": 1,
+    "explanation": "company는 단수이므로 launches가 정답입니다."
+  },
+  {
+    "id": 44,
+    "question": "뜻 고르기 (decline)",
+    "sentence": "decline = ?",
+    "options": ["감소하다", "지지하다", "연설하다", "풍부하다"],
+    "answer": 0,
+    "explanation": "decline은 '감소하다'라는 뜻입니다."
+  },
+
+  {
+    "id": 45,
+    "question": "문장 완성",
+    "sentence": "The service will be available _____ next month.",
+    "options": ["from", "at", "on", "to"],
+    "answer": 0,
+    "explanation": "기간의 시작점을 나타내므로 from이 정답입니다."
+  },
+  {
+    "id": 46,
+    "question": "뜻 고르기 (retain)",
+    "sentence": "retain = ?",
+    "options": ["유지하다", "삭제하다", "연결하다", "고용하다"],
+    "answer": 0,
+    "explanation": "retain은 '유지하다'라는 뜻입니다."
+  },
+  {
+    "id": 47,
+    "question": "문장 완성",
+    "sentence": "She _____ the meeting every week.",
+    "options": ["lead", "leads", "led", "leading"],
+    "answer": 1,
+    "explanation": "She는 3인칭 단수이므로 leads가 정답입니다."
+  },
+  {
+    "id": 48,
+    "question": "뜻 고르기 (assemble)",
+    "sentence": "assemble = ?",
+    "options": ["조립하다", "요구하다", "고민하다", "혼합하다"],
+    "answer": 0,
+    "explanation": "assemble은 '조립하다'라는 뜻입니다."
+  },
+
+  {
+    "id": 49,
+    "question": "문장 완성",
+    "sentence": "They _____ the building last year.",
+    "options": ["construct", "constructs", "constructed", "constructing"],
+    "answer": 2,
+    "explanation": "last year는 과거 시점이므로 constructed가 정답입니다."
+  },
+  {
+    "id": 50,
+    "question": "뜻 고르기 (acquire)",
+    "sentence": "acquire = ?",
+    "options": ["획득하다", "제공하다", "감사하다", "규제하다"],
+    "answer": 0,
+    "explanation": "acquire는 '획득하다'라는 뜻입니다."
+  }
+]
